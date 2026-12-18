@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Materi Pembelajaran H5P",
+  "short_name": "Materi H5P",
+  "description": "Materi pembelajaran interaktif H5P yang dapat digunakan online dan offline setelah tersimpan.",
+  "lang": "id-ID",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5fff"
+}

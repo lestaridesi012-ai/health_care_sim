@@ -1,0 +1,27 @@
+PAKET PWA H5P UNTUK GITHUB PAGES
+
+Isi paket:
+- index.html       : materi H5P asli dengan pemasangan PWA
+- manifest.json    : identitas aplikasi
+- sw.js            : service worker untuk cache/offline
+- PETUNJUK-GITHUB.txt
+
+CARA PASANG:
+1. Ekstrak ZIP.
+2. Unggah KEEMPAT file langsung ke folder utama repositori GitHub (root).
+3. Di GitHub buka Settings > Pages.
+4. Pada Build and deployment pilih:
+   Source: Deploy from a branch
+   Branch: main
+   Folder: / (root)
+5. Klik Save dan tunggu proses deployment.
+6. Buka alamat Pages yang diberikan GitHub menggunakan HTTPS.
+7. Saat pertama kali, internet harus aktif. Tunggu sampai halaman H5P selesai dimuat.
+8. Muat ulang sekali, lalu coba buka lagi. Pasang aplikasi melalui menu Install/Add to Home Screen jika tersedia.
+9. Untuk tes offline, matikan internet dan buka kembali halaman/aplikasi.
+
+CATATAN:
+- Service worker hanya bekerja melalui HTTPS (GitHub Pages sudah HTTPS) atau localhost.
+- Offline pertama kali tidak bisa dilakukan sebelum halaman dibuka online dan cache berhasil tersimpan.
+- File H5P utama tersimpan dalam index.html. Media/layanan dari domain luar (misalnya YouTube/Vimeo), login, pelaporan, atau fitur server tetap dapat memerlukan internet.
+- Setelah memperbarui file di GitHub, buka situs online dan tunggu service worker mengambil versi baru. Jika masih melihat versi lama, lakukan hard refresh (Ctrl+Shift+R) atau hapus data situs/cache browser lalu buka kembali.
